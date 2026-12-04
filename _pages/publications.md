@@ -17,7 +17,7 @@ Konstantin Golobokov, Tao Jiang, Lin Xiao<br />
 Working paper (2026)
 -->
 
-**Second-Moment Stochastic Approximation Methods** [[paper](https://arxiv.org/abs/2609.36600)]<br />
+**Second-Moment Stochastic Approximation Methods** [[paper](https://arxiv.org/abs/2609.36600) [talk at SIAM MDS26]({{ base_path }}/files/smsa_TaoJ.pdf)]<br />
 Tao Jiang, Lin Xiao<br />
 arXiv preprint arXiv:2609.36600 (2026)
 
